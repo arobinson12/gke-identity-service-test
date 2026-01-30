@@ -1,0 +1,7 @@
+project_id      = "my-project-id"
+org_id          = "1234567890"
+region          = "us-central1"
+vpc_name        = "" # Leave empty to create new, or "my-vpc" to use existing
+oidc_client_id  = "client-id"
+oidc_client_secret = "client-secret"
+oidc_issuer_uri = "https://accounts.google.com" # Example
